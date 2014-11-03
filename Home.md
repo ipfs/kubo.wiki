@@ -18,7 +18,7 @@ Linux (Ubuntu 14.04)
 
 Install Fuse with `sudo apt-get install fuse`. 
 Change permissions on the fuse config: `sudo chown <username>:<groupname> /etc/fuse.conf`
-`<groupname>` should probably be `fuse`
+(note `<groupname>` should probably be `fuse`)
 
 If the mount command crashes and your mountpoint gets stuck, `sudo umount /ipfs` 
 
