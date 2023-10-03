@@ -1,7 +1,3 @@
-# Status
-* 2023-07-05: we have a logo.
-* 2023-04-13: this is in progress
-
 # Naming
 
 Branding as a proper noun is referred to as "Kubo" with a capital K.
